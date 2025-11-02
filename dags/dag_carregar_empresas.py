@@ -1,7 +1,7 @@
 import pandas as pd
 import requests
-from airflow.sdk.dag import dag
-from airflow.sdk.task import task
+from airflow.sdk import dag
+from airflow.sdk import task
 from airflow.providers.postgres.hooks.postgres import PostgresHook
 import pendulum
 
